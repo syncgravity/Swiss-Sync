@@ -1,4 +1,106 @@
-# Swiss Ephemeris Bindings
+# Swiss-Sync
+
+A small, self-contained ephemeris worker built on the
+[Swiss Ephemeris](https://www.astro.com/swisseph/swephinfo_e.htm). It fetches a
+pinned upstream release, verifies every file by hash, compiles it locally and
+answers one JSON query per line. It needs no network at run time and has no
+fallback: if the verified files or the native library are not what the manifest
+says, it refuses to answer.
+
+## Quick start
+
+Requires Python 3.10 or later, `gcc` and `make`.
+
+```bash
+git clone https://github.com/syncgravity/Swiss-Sync.git SwissSync && cd SwissSync
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt          # pyerfa and numpy, pinned
+python swiss-fetch.py data               # pinned Swiss source and 1800–2399 files, hash-verified
+python swiss-build.py data               # compiles libswe.so; needs gcc and make
+python tests/test_worker.py data         # the standalone check
+
+echo '{"id":1,"epoch_ms":1797724800000,"observer":{"latitude":41.31,"longitude":-105.59}}' \
+  | python -u swiss-worker.py data sky
+```
+
+The fetched source, ephemeris files and the compiled library stay in `data/`,
+which is not committed.
+
+## Protocol
+
+The worker is started as `python -u swiss-worker.py <data directory> <mode>`.
+
+1. It prints one readiness line: `{"ready": true, "manifest_digest", "profile_digest", "native_version"}`,
+   or `{"ready": false, "error"}` and exits if the files or the library are not
+   what the manifest pins.
+2. Each query is one line: `{"id": <integer>, "epoch_ms": <Unix milliseconds>}`.
+   In `sky` mode it may add `"observer": {"latitude": <deg>, "longitude": <deg east>}`.
+3. Each answer is one line: `{"id", "result"}` or `{"id", "error"}`. Errors are
+   `UNSUPPORTED_EPOCH`, `INVALID_QUERY`, `SWISS_TIME_MISMATCH`,
+   `SWISS_FILES_CHANGED`, `SWISS_BACKEND_REJECTED` or `SWISS_CALCULATION_FAILED`.
+
+A `sky` result holds:
+
+| Field | Content |
+|---|---|
+| `chart.bodies` | Sun, Moon, Mercury to Pluto, Chiron, `MeanNode`, `TrueNode`: tropical longitude, latitude, declination and daily motion, apparent and geocentric |
+| `chart.timescale` | `UTC` from 1972 to 2030, otherwise `UT1` |
+| `methods` | How each body was calculated, and its distance in AU |
+| `ayanamsa` | Degrees for `lahiri`, `raman`, `krishnamurti` and `fagan-bradley` at that instant, including nutation; subtract from a tropical longitude for the sidereal one |
+| `observer` | `null`, or for the given place: `angles` (Ascendant, Midheaven), `moon` (topocentric longitude and latitude, azimuth from north, true altitude), `moonrise_ms`, `moonset_ms` |
+| `manifest_digest`, `profile_digest` | What produced the answer |
+
+Signs, nakshatras, houses, phases and any reading of a chart are left to the
+caller.
+
+## Profiles
+
+The second argument selects a profile. Each profile file states its frame,
+corrections, date range and limits, and its digest is returned with every answer.
+
+| Mode | File | What it returns |
+|---|---|---|
+| `geometric` | `swiss-profile.json` | Geometric ICRF states and mean ecliptic coordinates, 2000 to mid-2027 |
+| `apparent` | `swiss-apparent-profile.json` | Geocentric apparent positions and both lunar nodes, 2000 to mid-2027 |
+| `sky` | `swiss-sky-profile.json` | The apparent positions for 1900–2100, the ayanamsa of the date for four sidereal frames, and, with an optional `observer`, the Ascendant, Midheaven, the Moon as seen from that place and the next moonrise and moonset |
+
+Time handling in the `sky` profile is deliberate: from 1972 to 2030 UTC is
+converted with ERFA and cross-checked against Swiss; outside that span the
+instant is treated as Universal Time and the result says `UT1`.
+
+## Used by Tao
+
+The Tao timepiece runs this worker as a separate process and reads its
+answers; none of this code is part of Tao. Tao finds a checkout through
+`QUALION_SWISS_SYNC_DIR` (by default a `SwissSync` or `Swiss-Sync` folder beside
+its own) and the build through `QUALION_AION_SWISS_DATA_DIR`.
+
+## What has been checked
+
+- `tests/test_worker.py` compares the Ascendant and Midheaven with an
+  independent derivation from ERFA, checks Lahiri against its defining value,
+  a New Moon, a widely published chart, the observed Moon, and the refusals.
+- `validation/` holds records from comparisons with NASA/JPL Horizons made by
+  the Tao test suite for the `geometric` and `apparent` profiles. They are
+  evidence for those two profiles, not for anything observer-dependent.
+
+Not covered: aspects, house systems other than whole-sign angles, altitude
+above sea level, and any astrological interpretation.
+
+## Licence
+
+Swiss Ephemeris is offered by Astrodienst under the GNU Affero General Public
+License or a paid professional licence. This repository uses it under the AGPL,
+and its own files are offered under the AGPL version 3 (see `LICENSE`).
+`swiss-fetch.py` downloads the upstream licence notices with the source and
+they stay beside the build. If you run a modified version as a network
+service, the AGPL asks you to offer its source to the users of that service.
+
+---
+
+# C++ bindings
+
+*Earlier notes for a Node addon binding. The source for it is not yet in this repository; the worker above does not depend on it.*
 
 This repository contains C++ bindings for the ![Swiss Ephemeris](https://www.astro.com/swisseph/swephinfo_e.htm), a high precision ephemeris based upon the DExxx ephemerides ![NASA's JPL](https://ssd.jpl.nasa.gov/orbits.html).
 

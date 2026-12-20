@@ -1,0 +1,113 @@
+{
+  "schema": "qualion.swiss.validation.v1",
+  "upstream_commit": "aacf962d19d79f8bc921dbcdaacf306d85be1917",
+  "native_version": "2.10.03",
+  "reference": "NASA/JPL Horizons DE441 geometric ICRF vectors; independent ERFA UTC-to-TT conversion",
+  "cases": [
+    {
+      "utc": "2000-01-01T00:00:00Z",
+      "body": "Sun",
+      "backend_flags": 139122,
+      "position_error_km": 0.30643882546338796,
+      "direction_error_arcsec": 0.0003274592939954283
+    },
+    {
+      "utc": "2000-01-01T00:00:00Z",
+      "body": "Moon",
+      "backend_flags": 139122,
+      "position_error_km": 0.000582401565380412,
+      "direction_error_arcsec": 0.00026392668882567374
+    },
+    {
+      "utc": "2016-12-31T23:59:59Z",
+      "body": "Sun",
+      "backend_flags": 139122,
+      "position_error_km": 0.2386001651569345,
+      "direction_error_arcsec": 0.00028281142547296204
+    },
+    {
+      "utc": "2016-12-31T23:59:59Z",
+      "body": "Moon",
+      "backend_flags": 139122,
+      "position_error_km": 0.0003369539921687349,
+      "direction_error_arcsec": 0.00017723922971713552
+    },
+    {
+      "utc": "2017-01-01T00:00:00Z",
+      "body": "Sun",
+      "backend_flags": 139122,
+      "position_error_km": 0.23913381865282118,
+      "direction_error_arcsec": 0.0002836979681052962
+    },
+    {
+      "utc": "2017-01-01T00:00:00Z",
+      "body": "Moon",
+      "backend_flags": 139122,
+      "position_error_km": 0.00036124164543373824,
+      "direction_error_arcsec": 0.00019010290563416775
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Sun",
+      "backend_flags": 139122,
+      "position_error_km": 0.5935137939633075,
+      "direction_error_arcsec": 0.0008250614056199082
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Moon",
+      "backend_flags": 139122,
+      "position_error_km": 0.0019778136669451295,
+      "direction_error_arcsec": 0.0010084180918772752
+    },
+    {
+      "utc": "2026-08-02T00:00:00Z",
+      "body": "Sun",
+      "backend_flags": 139122,
+      "position_error_km": 0.7229431676307593,
+      "direction_error_arcsec": 0.00018645074998262427
+    },
+    {
+      "utc": "2026-08-02T00:00:00Z",
+      "body": "Moon",
+      "backend_flags": 139122,
+      "position_error_km": 0.0010045462187190306,
+      "direction_error_arcsec": 0.00048391768511431944
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Sun",
+      "backend_flags": 139122,
+      "position_error_km": 0.48947978153697774,
+      "direction_error_arcsec": 0.00013434660421736272
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Moon",
+      "backend_flags": 139122,
+      "position_error_km": 0.0014781075487914864,
+      "direction_error_arcsec": 0.0007622064646517448
+    },
+    {
+      "utc": "2027-06-30T23:59:59Z",
+      "body": "Sun",
+      "backend_flags": 139122,
+      "position_error_km": 0.6544225125335215,
+      "direction_error_arcsec": 0.0008338964901198976
+    },
+    {
+      "utc": "2027-06-30T23:59:59Z",
+      "body": "Moon",
+      "backend_flags": 139122,
+      "position_error_km": 0.0003356741706744432,
+      "direction_error_arcsec": 0.0001291328862762218
+    }
+  ],
+  "file_backed_bodies_checked": 11,
+  "missing_data_backend": 4,
+  "missing_data_must_be_rejected": true,
+  "limitations": [
+    "Local verification only; no Swiss production adapter or license activation",
+    "No independent apparent, topocentric, houses or nodal validation"
+  ]
+}

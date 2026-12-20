@@ -1,0 +1,57 @@
+{
+  "schema": "qualion.swiss.profile.v1",
+  "profile": "swiss-de441-geocentric-apparent-sky-v2",
+  "source_manifest_digest": "f40bcef4106ba6ef2bb46f8db666ad5ebead982053238fb72c1cdbc580c63842",
+  "native_version": "2.10.03",
+  "utc_start": "1900-01-01T00:00:00.000Z",
+  "utc_end_exclusive": "2100-01-01T00:00:00.000Z",
+  "frame": "geocentric-true-ecliptic-of-date-Swiss-2.10.03",
+  "declination_frame": "geocentric-true-equator-of-date-Swiss-2.10.03",
+  "zodiac": "tropical",
+  "corrections": "native-apparent-physical-geometric-nodes",
+  "calculation_version": "swiss-2.10.03-native-apparent-nodes-sky-v2",
+  "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Jupiter",
+    "Saturn",
+    "Uranus",
+    "Neptune",
+    "Pluto",
+    "Chiron",
+    "MeanNode",
+    "TrueNode"
+  ],
+  "missing": [
+    "aspects"
+  ],
+  "activation": "Sky display",
+  "planetary_positions": "Swiss default planetary system barycenters; Sun, Moon and Chiron body centers",
+  "lunar_nodes": "Ascending mean analytical and instantaneous osculating nodes; mathematical points, geometric with nutation, no light-time correction",
+  "utc_era_start": "1972-01-01T00:00:00.000Z",
+  "time_policy": "Within the UTC era (utc_era_start to utc_era_end_exclusive) UTC is converted to TT with ERFA and cross-checked against Swiss. Outside it the instant is civil Universal Time converted by Swiss with its Delta T model, and the chart timescale is UT1: before 1972 modern UTC does not exist, and after the era end leap seconds are not yet announced, so the instant is uncertain by up to a second and by the error of the Delta T forecast.",
+  "ayanamsa_systems": [
+    {
+      "system": "lahiri",
+      "sidereal_mode": 1
+    },
+    {
+      "system": "raman",
+      "sidereal_mode": 3
+    },
+    {
+      "system": "krishnamurti",
+      "sidereal_mode": 5
+    },
+    {
+      "system": "fagan-bradley",
+      "sidereal_mode": 0
+    }
+  ],
+  "ayanamsa": "Swiss ayanamsa of date including nutation, so that true tropical longitude minus ayanamsa equals the Swiss sidereal longitude; cross-checked on the Moon at every query",
+  "observer": "Optional geodetic latitude and longitude at sea level. With an observer the result adds the Ascendant and Midheaven (tropical, true ecliptic of date), the topocentric Moon with azimuth from north and true altitude, and the next moonrise and moonset (upper limb, standard refraction).",
+  "utc_era_end_exclusive": "2030-01-01T00:00:00.000Z"
+}

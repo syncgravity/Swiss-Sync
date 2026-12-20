@@ -1,0 +1,251 @@
+{
+  "schema": "qualion.swiss.adapter-validation.v1",
+  "manifest_digest": "f40bcef4106ba6ef2bb46f8db666ad5ebead982053238fb72c1cdbc580c63842",
+  "profile_digest": "291e25fc168fa54dd53d2870c278e639191912a4e76a6059baf2091e6f903d33",
+  "cases": [
+    {
+      "utc": "2000-01-01T00:00:00Z",
+      "body": "Sun",
+      "position_error_km": 0.30643882546338796,
+      "relative_position_error": 2.0831389853821217e-9,
+      "longitude_error_arcsec": 0.0002838436557794921,
+      "latitude_error_arcsec": 0.00016328647545986582,
+      "declination_error_arcsec": 0.0001418036120526267,
+      "speed_error_deg_per_day": 1.2355773515437818e-7
+    },
+    {
+      "utc": "2000-01-01T00:00:00Z",
+      "body": "Moon",
+      "position_error_km": 0.000582401565380412,
+      "relative_position_error": 1.4526149293954514e-9,
+      "longitude_error_arcsec": 0.00008947190508479252,
+      "latitude_error_arcsec": 0.00024843231472004845,
+      "declination_error_arcsec": 0.0002067927205473552,
+      "speed_error_deg_per_day": 7.431930448831281e-8
+    },
+    {
+      "utc": "2016-12-31T23:59:59Z",
+      "body": "Sun",
+      "position_error_km": 0.23860016515693452,
+      "relative_position_error": 1.6219689721432265e-9,
+      "longitude_error_arcsec": 0.00019976350813522004,
+      "latitude_error_arcsec": 0.00020019181391325286,
+      "declination_error_arcsec": 0.00018341987129133486,
+      "speed_error_deg_per_day": 6.296226739976873e-8
+    },
+    {
+      "utc": "2016-12-31T23:59:59Z",
+      "body": "Moon",
+      "position_error_km": 0.0003369539921687349,
+      "relative_position_error": 8.611188034175844e-10,
+      "longitude_error_arcsec": 0.00015189989426289685,
+      "latitude_error_arcsec": 0.00009147421859978522,
+      "declination_error_arcsec": 0.00012971281009299673,
+      "speed_error_deg_per_day": 8.267014983687204e-8
+    },
+    {
+      "utc": "2017-01-01T00:00:00Z",
+      "body": "Sun",
+      "position_error_km": 0.2391338186528212,
+      "relative_position_error": 1.6255966710265747e-9,
+      "longitude_error_arcsec": 0.00020101751943002455,
+      "latitude_error_arcsec": 0.00020019134961834784,
+      "declination_error_arcsec": 0.00018331820541561683,
+      "speed_error_deg_per_day": 6.296144050566e-8
+    },
+    {
+      "utc": "2017-01-01T00:00:00Z",
+      "body": "Moon",
+      "position_error_km": 0.0003612416454337382,
+      "relative_position_error": 9.231884541327134e-10,
+      "longitude_error_arcsec": 0.00016744079402997158,
+      "latitude_error_arcsec": 0.00009019975886204179,
+      "declination_error_arcsec": 0.00013276113008942048,
+      "speed_error_deg_per_day": 8.26094499473129e-8
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Sun",
+      "position_error_km": 0.5935137939633075,
+      "relative_position_error": 4.004546921040619e-9,
+      "longitude_error_arcsec": 0.0008209992301999591,
+      "latitude_error_arcsec": 0.0000817714418773288,
+      "declination_error_arcsec": 0.0002346477923964585,
+      "speed_error_deg_per_day": 2.1095285296368615e-8
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Moon",
+      "position_error_km": 0.0019778136669451295,
+      "relative_position_error": 4.920703522703117e-9,
+      "longitude_error_arcsec": 0.0010096227470057784,
+      "latitude_error_arcsec": 0.000049722088846237966,
+      "declination_error_arcsec": 0.00024646760152791103,
+      "speed_error_deg_per_day": 2.0388631227774567e-8
+    },
+    {
+      "utc": "2026-08-02T00:00:00Z",
+      "body": "Sun",
+      "position_error_km": 0.7229431676307593,
+      "relative_position_error": 4.761898127159635e-9,
+      "longitude_error_arcsec": 0.000072578359322506,
+      "latitude_error_arcsec": 0.00017174470343066912,
+      "declination_error_arcsec": 0.00014611863718982931,
+      "speed_error_deg_per_day": 3.567444195606839e-8
+    },
+    {
+      "utc": "2026-08-02T00:00:00Z",
+      "body": "Moon",
+      "position_error_km": 0.0010045462187190306,
+      "relative_position_error": 2.5832328184105465e-9,
+      "longitude_error_arcsec": 0.0004835269464820158,
+      "latitude_error_arcsec": 0.000024263306563909737,
+      "declination_error_arcsec": 0.00016651169563175472,
+      "speed_error_deg_per_day": 3.133232162610966e-8
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Sun",
+      "position_error_km": 0.48947978153697774,
+      "relative_position_error": 3.276687587933747e-9,
+      "longitude_error_arcsec": 0.0001198575318994699,
+      "latitude_error_arcsec": 0.000060689450922998,
+      "declination_error_arcsec": 0.0001018716343281767,
+      "speed_error_deg_per_day": 1.6398079782931063e-8
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Moon",
+      "position_error_km": 0.0014781075487914864,
+      "relative_position_error": 3.806591888707748e-9,
+      "longitude_error_arcsec": 0.0007640239800821291,
+      "latitude_error_arcsec": 0.000003702798068161428,
+      "declination_error_arcsec": 0.00028781445067238565,
+      "speed_error_deg_per_day": 1.0927010407613125e-9
+    },
+    {
+      "utc": "2027-06-30T23:59:59Z",
+      "body": "Sun",
+      "position_error_km": 0.6544225125335213,
+      "relative_position_error": 4.302805364448621e-9,
+      "longitude_error_arcsec": 0.0006648289854638278,
+      "latitude_error_arcsec": 0.0005033745030077444,
+      "declination_error_arcsec": 0.0004573639387217554,
+      "speed_error_deg_per_day": 1.420934103713023e-8
+    },
+    {
+      "utc": "2027-06-30T23:59:59Z",
+      "body": "Moon",
+      "position_error_km": 0.0003356741706744432,
+      "relative_position_error": 9.050729672435919e-10,
+      "longitude_error_arcsec": 0.00010711892173276283,
+      "latitude_error_arcsec": 0.00007273104678517939,
+      "declination_error_arcsec": 0.00009660552677814849,
+      "speed_error_deg_per_day": 5.3081981477021145e-8
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Mercury",
+      "position_error_km": 0.40790649981428295,
+      "relative_position_error": 2.6483479188265207e-9,
+      "longitude_error_arcsec": 0.00032897619348659646,
+      "latitude_error_arcsec": 0.00009003248706562772,
+      "declination_error_arcsec": 0.00018708142874857003,
+      "speed_error_deg_per_day": 2.082557171156907e-8
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Venus",
+      "position_error_km": 0.7984060588321008,
+      "relative_position_error": 1.7721722851619977e-8,
+      "longitude_error_arcsec": 0.002426905575703131,
+      "latitude_error_arcsec": 0.0008936020787331245,
+      "declination_error_arcsec": 0.0016558828548340898,
+      "speed_error_deg_per_day": 4.4338254179265846e-9
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Mars",
+      "position_error_km": 0.37932585736074637,
+      "relative_position_error": 1.5887732647430705e-9,
+      "longitude_error_arcsec": 0.000016641024558339268,
+      "latitude_error_arcsec": 0.0003186308409119931,
+      "declination_error_arcsec": 0.0003122760034557359,
+      "speed_error_deg_per_day": 8.275965801551877e-9
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Jupiter",
+      "position_error_km": 1.743710916656186,
+      "relative_position_error": 2.0098199477478494e-9,
+      "longitude_error_arcsec": 0.0001685838924458949,
+      "latitude_error_arcsec": 0.0002522698809848123,
+      "declination_error_arcsec": 0.0002930534023448672,
+      "speed_error_deg_per_day": 2.9031972381687865e-9
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Saturn",
+      "position_error_km": 2.020405457622629,
+      "relative_position_error": 1.6001380220595038e-9,
+      "longitude_error_arcsec": 0.00015817895473446697,
+      "latitude_error_arcsec": 0.00014289357537222713,
+      "declination_error_arcsec": 0.000193283235816466,
+      "speed_error_deg_per_day": 1.6679154585252931e-9
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Uranus",
+      "position_error_km": 5.003834745155684,
+      "relative_position_error": 1.7834982746457506e-9,
+      "longitude_error_arcsec": 0.00017091306290240027,
+      "latitude_error_arcsec": 0.00012588141529157326,
+      "declination_error_arcsec": 0.00009346345137828393,
+      "speed_error_deg_per_day": 4.598666933364193e-10
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Neptune",
+      "position_error_km": 3.419626596583037,
+      "relative_position_error": 7.906272809180139e-10,
+      "longitude_error_arcsec": 0.00010146277418243699,
+      "latitude_error_arcsec": 0.000047175506701080394,
+      "declination_error_arcsec": 0.00008359278629299638,
+      "speed_error_deg_per_day": 2.0117651988726948e-10
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Pluto",
+      "position_error_km": 5.742791524118665,
+      "relative_position_error": 1.0863346431376196e-9,
+      "longitude_error_arcsec": 0.00021123378246556967,
+      "latitude_error_arcsec": 0.00006566373045302498,
+      "declination_error_arcsec": 0.00011369824761686687,
+      "speed_error_deg_per_day": 2.395936088417372e-10
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Chiron",
+      "position_error_km": 641.219845039779,
+      "relative_position_error": 2.482837766730365e-7,
+      "longitude_error_arcsec": 0.012970551915714168,
+      "latitude_error_arcsec": 0.030907567600668706,
+      "declination_error_arcsec": 0.03349840692195016,
+      "speed_error_deg_per_day": 8.200969972560479e-10
+    }
+  ],
+  "acceptance_limits": {
+    "relative_position_error": 5e-7,
+    "longitude_latitude_declination_arcsec": 0.1,
+    "speed_deg_per_day": 0.00001
+  },
+  "warm_queries": 40,
+  "warm_p95_ms": 9.805254999999988,
+  "limitations": [
+    "Geometric geocentric mean coordinates only; no apparent, houses, nodes, aspects or observer transforms",
+    "Sun/Moon at seven epochs; broader body set at one epoch",
+    "Chiron reference JPL#171 orbit differs from Swiss integration; see per-body residuals",
+    "Local build receipt proves byte integrity after trusted local build, not a signed production release",
+    "Source gate keys are administrative test fixtures; no production source/license admission"
+  ]
+}

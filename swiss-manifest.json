@@ -1,0 +1,227 @@
+{
+  "schema": "qualion.swiss.dataset.v1",
+  "resource": "https://www.astro.com/swisseph/swepha_e.htm",
+  "upstream": "https://github.com/aloistr/swisseph",
+  "commit": "aacf962d19d79f8bc921dbcdaacf306d85be1917",
+  "retrieved_at": "2026-10-10",
+  "scope": "Native source and 1800-2399 planetary, lunar, main asteroid data; no annual PDFs",
+  "activation": "Local verification only; production license selection pending",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/LICENSE",
+      "bytes": 2371,
+      "sha256": "b6345743292c516d07799dfad46f1a641e5270da2160cc4d6bd54594d6faa991"
+    },
+    {
+      "path": "LICENSE.TXT",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/LICENSE.TXT",
+      "bytes": 7,
+      "sha256": "c693279643b8cd5d248172d9c22cb7cf4ed163a3c98c8a3f69c2717edd3eacb7"
+    },
+    {
+      "path": "Makefile",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/Makefile",
+      "bytes": 4687,
+      "sha256": "506658fbbe3c13ccf0d9cf6d6c0948e79945b991215eb35483b5d6d51d502e63"
+    },
+    {
+      "path": "agpl-3.0.txt",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/agpl-3.0.txt",
+      "bytes": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+    },
+    {
+      "path": "obama.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/obama.c",
+      "bytes": 3681,
+      "sha256": "767ab830dcc3c4083d0cee81009003f5d215488ff126cccc58259113f5bf9d3b"
+    },
+    {
+      "path": "readme.md",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/readme.md",
+      "bytes": 7398,
+      "sha256": "1dcbad0e9cc8de1f8c8ec9502445378e3e2f1e3071207126ac9745aa4b61614c"
+    },
+    {
+      "path": "seleapsec.txt",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/seleapsec.txt",
+      "bytes": 282,
+      "sha256": "fe4414ca92dccccb1be6e16a4ffff7195e484fc33a39acea3151ccd04729216f"
+    },
+    {
+      "path": "swecl.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swecl.c",
+      "bytes": 225773,
+      "sha256": "87c0df8da0292634709d0158d151f18b5c9c683a8941cc521e0de97a4a658565"
+    },
+    {
+      "path": "swedate.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swedate.c",
+      "bytes": 20063,
+      "sha256": "6790e989a003cb6422080d9aecf3c6567a25030f5b5647fd749e5b16422cfac7"
+    },
+    {
+      "path": "swedate.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swedate.h",
+      "bytes": 3191,
+      "sha256": "886b001815561f2c5f5e40418ce00d62377cb8962180c38062ac83bfdab77b38"
+    },
+    {
+      "path": "swedll.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swedll.h",
+      "bytes": 17785,
+      "sha256": "cc33c8a26c28d7cba817012040f4ff68260b378d2149d66bf2c341cbb80549d1"
+    },
+    {
+      "path": "sweephe4.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/sweephe4.c",
+      "bytes": 22699,
+      "sha256": "9afb38ad3d849561db938c5a27d3b6a794c0a5ab6c0d7bf61ad38a6fcc3ef5f8"
+    },
+    {
+      "path": "sweephe4.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/sweephe4.h",
+      "bytes": 9817,
+      "sha256": "2cab6af5381da9bb7cb08644577b71c7dd9e3a0e69a7080a659d30817448f7b1"
+    },
+    {
+      "path": "swehel.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swehel.c",
+      "bytes": 122777,
+      "sha256": "e4c0c6513f468462227aacaf0a52b46a7dd95569e1b86ea7356c5c27cb0fb871"
+    },
+    {
+      "path": "swehouse.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swehouse.c",
+      "bytes": 112460,
+      "sha256": "bb17029e5fc2318885bcb8bfba72af3b7cd2d6437b4013195e953e35dd06c254"
+    },
+    {
+      "path": "swehouse.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swehouse.h",
+      "bytes": 3702,
+      "sha256": "7a91a007a4de0900ed6d234d74da421b2372d245b09a2ba8b74d6e2e054a200c"
+    },
+    {
+      "path": "swejpl.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swejpl.c",
+      "bytes": 33613,
+      "sha256": "fcbf71ceb85cdff5e59438d4f72acb19d67363a6d8ab0ba59ceafe95d1c1fef3"
+    },
+    {
+      "path": "swejpl.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swejpl.h",
+      "bytes": 3995,
+      "sha256": "f61ae6173b150f456540afba68500989c642506822e0397cf99c2cb7f50aac0d"
+    },
+    {
+      "path": "swemini.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swemini.c",
+      "bytes": 2592,
+      "sha256": "72eefcfe9356ef72e2f343f859e19d22fa05d88cf782b48f89bfa5f3620f7e60"
+    },
+    {
+      "path": "swemmoon.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swemmoon.c",
+      "bytes": 61411,
+      "sha256": "d268760a942971471a8164d0753769caead9f39743589204966f7307675ef278"
+    },
+    {
+      "path": "swemplan.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swemplan.c",
+      "bytes": 27880,
+      "sha256": "d13502ca7b92e3e32317b67ba7f012d92fabd1d358c3394c094d5515a3567caa"
+    },
+    {
+      "path": "swemptab.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swemptab.h",
+      "bytes": 311984,
+      "sha256": "dc7595b81bd49e86a6204ed1e0a041c410a9de5c068fd1d90d350a82d604fb85"
+    },
+    {
+      "path": "swenut2000a.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swenut2000a.h",
+      "bytes": 68486,
+      "sha256": "83b0a2f569174b56c8e26971b00f85f5ae52265b34c1c53436c7122e0f1faad7"
+    },
+    {
+      "path": "sweodef.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/sweodef.h",
+      "bytes": 10215,
+      "sha256": "aa763c98cfa62d9a643432b6908c820ea0759fcbdee378cf4203b0de9c6c34e0"
+    },
+    {
+      "path": "sweph.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/sweph.c",
+      "bytes": 290708,
+      "sha256": "b172aad375f3a3327bf7d0090ffafc8b777363211e8d7b0ed18e4821939444f2"
+    },
+    {
+      "path": "sweph.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/sweph.h",
+      "bytes": 34466,
+      "sha256": "eab1d1727f85e88b2bcb8bc0df6c64c9f50430eb2a85a48e85ae1eb1250f769d"
+    },
+    {
+      "path": "swephexp.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swephexp.h",
+      "bytes": 40912,
+      "sha256": "53647b650504bbdec65166af1fbdb8580fa26a2ec821d5f50f032f5b0745b3cc"
+    },
+    {
+      "path": "swephgen4.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swephgen4.c",
+      "bytes": 9413,
+      "sha256": "40f81b51ad56c34af6b9850bb8f6ac9d56dc11e8cae754001756734f0c8adf63"
+    },
+    {
+      "path": "swephlib.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swephlib.c",
+      "bytes": 164779,
+      "sha256": "19a30e5310498249edb9c1915ddc8f8a5bc9b59f74f90f34f281b174ea9e04eb"
+    },
+    {
+      "path": "swephlib.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swephlib.h",
+      "bytes": 7786,
+      "sha256": "29a151bb0c6adcb73fa73eff805b498c26bdffbb81e82d55e1b50f79218ea82a"
+    },
+    {
+      "path": "swetest.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swetest.c",
+      "bytes": 147907,
+      "sha256": "2860645aefe989668a4ee47fdc9c74a1f78028fc69a54d36d0b12686027d1cbf"
+    },
+    {
+      "path": "swevents.c",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swevents.c",
+      "bytes": 100499,
+      "sha256": "a48bc6886a68f5c8b0f4ff91e2fe96b2cbe88c32e2ba7b4178920adeab7ab00e"
+    },
+    {
+      "path": "swevents.h",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/swevents.h",
+      "bytes": 4422,
+      "sha256": "82ce992f909854f7816386aaaf52f52826c315d5c926172195b57edbe32364e0"
+    },
+    {
+      "path": "ephe/sepl_18.se1",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/ephe/sepl_18.se1",
+      "bytes": 484061,
+      "sha256": "ca1393ceab3a44fbc895887cf789c68819ae6a1cbc9b22225872dbe4ccd99a66"
+    },
+    {
+      "path": "ephe/semo_18.se1",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/ephe/semo_18.se1",
+      "bytes": 1304771,
+      "sha256": "1ca07bd67c24374d77226180c20a4f9996cba013697894810518e7eb582ca4f7"
+    },
+    {
+      "path": "ephe/seas_18.se1",
+      "url": "https://raw.githubusercontent.com/aloistr/swisseph/aacf962d19d79f8bc921dbcdaacf306d85be1917/ephe/seas_18.se1",
+      "bytes": 223004,
+      "sha256": "a2cd8fc33807c78ca9a700c91c2e042258b12fc4796519e00781440b5ad8b2e2"
+    }
+  ]
+}

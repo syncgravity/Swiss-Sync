@@ -1,0 +1,36 @@
+{
+  "schema": "qualion.swiss.profile.v1",
+  "profile": "swiss-de441-geocentric-geometric-v1",
+  "source_manifest_digest": "f40bcef4106ba6ef2bb46f8db666ad5ebead982053238fb72c1cdbc580c63842",
+  "native_version": "2.10.03",
+  "utc_start": "2000-01-01T00:00:00.000Z",
+  "utc_end_exclusive": "2027-07-01T00:00:00.000Z",
+  "frame": "geocentric-mean-ecliptic-of-date-IAU2006",
+  "declination_frame": "geocentric-mean-equator-of-date-IAU2006",
+  "zodiac": "tropical",
+  "corrections": "geometric-NONE",
+  "calculation_version": "swiss-2.10.03-erfa-2.0.1.5-geometric-v1",
+  "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Jupiter",
+    "Saturn",
+    "Uranus",
+    "Neptune",
+    "Pluto",
+    "Chiron"
+  ],
+  "missing": [
+    "houses",
+    "angles",
+    "aspects",
+    "lunar-nodes",
+    "apparent-coordinates",
+    "observer-transforms"
+  ],
+  "activation": "Internal local adapter only; no public route or production license selected",
+  "planetary_positions": "Swiss default planetary system barycenters; Sun, Moon and Chiron body centers"
+}

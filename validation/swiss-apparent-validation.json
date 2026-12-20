@@ -1,0 +1,397 @@
+{
+  "schema": "qualion.swiss.apparent-validation.v1",
+  "manifest_digest": "f40bcef4106ba6ef2bb46f8db666ad5ebead982053238fb72c1cdbc580c63842",
+  "profile_digest": "3b46ef9be35a9db31372bb878de47048bf98f87ae70c9090af0fd042ebe08afe",
+  "physical_cases": [
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Sun",
+      "longitude_error_arcsec": 0.04917491105516092,
+      "latitude_error_arcsec": 0.03868758308684486,
+      "declination_error_arcsec": 0.00018634544147744236,
+      "speed_error_deg_per_day": 0.00005816333019392772
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Moon",
+      "longitude_error_arcsec": 0.05347089754650369,
+      "latitude_error_arcsec": 0.008615447395499132,
+      "declination_error_arcsec": 0.00022170715823222054,
+      "speed_error_deg_per_day": 0.000039158450331200356
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Mercury",
+      "longitude_error_arcsec": 0.04875248237112828,
+      "latitude_error_arcsec": 0.036070812173161215,
+      "declination_error_arcsec": 0.0002298719422810791,
+      "speed_error_deg_per_day": 0.000050142473722702974
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Venus",
+      "longitude_error_arcsec": 0.0502273527217767,
+      "latitude_error_arcsec": 0.02112288093396586,
+      "declination_error_arcsec": 0.000006527015727897378,
+      "speed_error_deg_per_day": 0.000019012364831372253
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Mars",
+      "longitude_error_arcsec": 0.04900969138361688,
+      "latitude_error_arcsec": 0.03668503253173583,
+      "declination_error_arcsec": 0.00003399888370836379,
+      "speed_error_deg_per_day": 0.00005403971717987677
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Jupiter",
+      "longitude_error_arcsec": 0.04948728592353291,
+      "latitude_error_arcsec": 0.0036992592980844563,
+      "declination_error_arcsec": 0.00007160337602840627,
+      "speed_error_deg_per_day": 0.000009161567059844111
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Saturn",
+      "longitude_error_arcsec": 0.05116760048622382,
+      "latitude_error_arcsec": 0.006444062382904292,
+      "declination_error_arcsec": 0.00017395735412151225,
+      "speed_error_deg_per_day": 0.0000011337581909687255
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Uranus",
+      "longitude_error_arcsec": 0.048705453673392185,
+      "latitude_error_arcsec": 0.03981779444841571,
+      "declination_error_arcsec": 0.00023448802579650874,
+      "speed_error_deg_per_day": 0.00001545796627874102
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Neptune",
+      "longitude_error_arcsec": 0.04849759352509864,
+      "latitude_error_arcsec": 0.04088460925990578,
+      "declination_error_arcsec": 0.0002562722897891945,
+      "speed_error_deg_per_day": 0.000002139511811834194
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Pluto",
+      "longitude_error_arcsec": 0.05450308799481718,
+      "latitude_error_arcsec": 0.02623999098645413,
+      "declination_error_arcsec": 0.0006228682273956565,
+      "speed_error_deg_per_day": 0.000016948642124828273
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "Chiron",
+      "longitude_error_arcsec": 0.06442604540097818,
+      "latitude_error_arcsec": 0.07309529025576467,
+      "declination_error_arcsec": 0.09736425509032642,
+      "speed_error_deg_per_day": 0.000028971104860400776
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Sun",
+      "longitude_error_arcsec": 0.0485379011479381,
+      "latitude_error_arcsec": 0.031327451920575386,
+      "declination_error_arcsec": 0.0002196295081802191,
+      "speed_error_deg_per_day": 0.00004135670381044676
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Moon",
+      "longitude_error_arcsec": 0.04878677368651552,
+      "latitude_error_arcsec": 0.008693263470682666,
+      "declination_error_arcsec": 0.0011536868996131489,
+      "speed_error_deg_per_day": 0.00001738216421820482
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Mercury",
+      "longitude_error_arcsec": 0.04790732664332609,
+      "latitude_error_arcsec": 0.033984092314653935,
+      "declination_error_arcsec": 0.0005685591869308837,
+      "speed_error_deg_per_day": 0.000024092754795534965
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Venus",
+      "longitude_error_arcsec": 0.04772086408593168,
+      "latitude_error_arcsec": 0.0048023894333226735,
+      "declination_error_arcsec": 0.0002602730127421182,
+      "speed_error_deg_per_day": 0.00003751869467039093
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Mars",
+      "longitude_error_arcsec": 0.04762447997563868,
+      "latitude_error_arcsec": 0.03702927690274471,
+      "declination_error_arcsec": 0.000528899074936362,
+      "speed_error_deg_per_day": 0.000021588715223175292
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Jupiter",
+      "longitude_error_arcsec": 0.0479129901577835,
+      "latitude_error_arcsec": 0.03935177513288493,
+      "declination_error_arcsec": 0.00047064631871762685,
+      "speed_error_deg_per_day": 0.000041540366223558056
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Saturn",
+      "longitude_error_arcsec": 0.04779626233357703,
+      "latitude_error_arcsec": 0.039844384184278825,
+      "declination_error_arcsec": 0.000647083372484758,
+      "speed_error_deg_per_day": 0.000028001011479344973
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Uranus",
+      "longitude_error_arcsec": 0.047951901751730475,
+      "latitude_error_arcsec": 0.001526876450475001,
+      "declination_error_arcsec": 0.0005858514505518997,
+      "speed_error_deg_per_day": 0.000016247573834123064
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Neptune",
+      "longitude_error_arcsec": 0.04830332491110312,
+      "latitude_error_arcsec": 0.02730666087567002,
+      "declination_error_arcsec": 0.00021480560050690656,
+      "speed_error_deg_per_day": 0.000029964441319522972
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Pluto",
+      "longitude_error_arcsec": 0.047873702033029986,
+      "latitude_error_arcsec": 0.03982106020288256,
+      "declination_error_arcsec": 0.0005914183446975585,
+      "speed_error_deg_per_day": 0.0000027331692163991284
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "Chiron",
+      "longitude_error_arcsec": 0.04465798201636062,
+      "latitude_error_arcsec": 0.08330471801176742,
+      "declination_error_arcsec": 0.0927062177073168,
+      "speed_error_deg_per_day": 0.000009020989070011864
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Sun",
+      "longitude_error_arcsec": 0.04674884203268448,
+      "latitude_error_arcsec": 0.009742588980195189,
+      "declination_error_arcsec": 0.0008052687380910584,
+      "speed_error_deg_per_day": 0.0000177052247027909
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Moon",
+      "longitude_error_arcsec": 0.04489814318731078,
+      "latitude_error_arcsec": 0.008449266732668548,
+      "declination_error_arcsec": 0.000494795551730931,
+      "speed_error_deg_per_day": 0.00005802151423495161
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Mercury",
+      "longitude_error_arcsec": 0.04492667194426758,
+      "latitude_error_arcsec": 0.007218905524553065,
+      "declination_error_arcsec": 0.0011005209799463955,
+      "speed_error_deg_per_day": 0.000012550731234517443
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Venus",
+      "longitude_error_arcsec": 0.039140780882007675,
+      "latitude_error_arcsec": 0.0028894368753640265,
+      "declination_error_arcsec": 0.002524795553426884,
+      "speed_error_deg_per_day": 0.00005296989139330632
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Mars",
+      "longitude_error_arcsec": 0.04709717886726139,
+      "latitude_error_arcsec": 0.03980066747697464,
+      "declination_error_arcsec": 0.00002961055400874102,
+      "speed_error_deg_per_day": 0.0000011936205139839728
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Jupiter",
+      "longitude_error_arcsec": 0.0471037309125677,
+      "latitude_error_arcsec": 0.03761168905485057,
+      "declination_error_arcsec": 0.00018034446895853762,
+      "speed_error_deg_per_day": 0.000015365532852168462
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Saturn",
+      "longitude_error_arcsec": 0.048935347422229825,
+      "latitude_error_arcsec": 0.013941650403737071,
+      "declination_error_arcsec": 0.000447541058612444,
+      "speed_error_deg_per_day": 0.000020743400266171053
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Uranus",
+      "longitude_error_arcsec": 0.04718680711448542,
+      "latitude_error_arcsec": 0.021767431239494428,
+      "declination_error_arcsec": 0.0010734255468491938,
+      "speed_error_deg_per_day": 0.00002647661586762523
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Neptune",
+      "longitude_error_arcsec": 0.04780135573128064,
+      "latitude_error_arcsec": 0.019555506446167215,
+      "declination_error_arcsec": 0.0006120365306561126,
+      "speed_error_deg_per_day": 0.000019374409797920378
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Pluto",
+      "longitude_error_arcsec": 0.04722172543552006,
+      "latitude_error_arcsec": 0.039778475115426204,
+      "declination_error_arcsec": 0.0005109183476292856,
+      "speed_error_deg_per_day": 0.000043366956346375767
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "Chiron",
+      "longitude_error_arcsec": 0.05989350220261258,
+      "latitude_error_arcsec": 0.029108456676230077,
+      "declination_error_arcsec": 0.032684658167170255,
+      "speed_error_deg_per_day": 0.00004783348372874863
+    }
+  ],
+  "node_cases": [
+    {
+      "utc": "2000-01-01T00:00:00Z",
+      "body": "MeanNode",
+      "longitude_error_arcsec": 0.0007572607501060702,
+      "declination_error_arcsec": 0.0005128145460275846,
+      "speed_error_deg_per_day": 1.0374821368674958e-7
+    },
+    {
+      "utc": "2000-01-01T00:00:00Z",
+      "body": "TrueNode",
+      "longitude_error_arcsec": 0.0019182934920536354,
+      "declination_error_arcsec": 0.0007863725031143076,
+      "speed_error_deg_per_day": 0.0000027161931588429167
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "MeanNode",
+      "longitude_error_arcsec": 0.0005977803084533662,
+      "declination_error_arcsec": 0.0004685497174250486,
+      "speed_error_deg_per_day": 8.186342731475449e-8
+    },
+    {
+      "utc": "2000-01-01T12:00:00Z",
+      "body": "TrueNode",
+      "longitude_error_arcsec": 0.0032523855225008447,
+      "declination_error_arcsec": 0.0004364602375517279,
+      "speed_error_deg_per_day": 0.0000026904275487599216
+    },
+    {
+      "utc": "2016-12-31T23:59:59Z",
+      "body": "MeanNode",
+      "longitude_error_arcsec": 0.03255742581131926,
+      "declination_error_arcsec": 0.01196521159272379,
+      "speed_error_deg_per_day": 5.459922855499677e-8
+    },
+    {
+      "utc": "2016-12-31T23:59:59Z",
+      "body": "TrueNode",
+      "longitude_error_arcsec": 0.0024116642634908203,
+      "declination_error_arcsec": 0.0009211262536723552,
+      "speed_error_deg_per_day": 1.8786090695555036e-7
+    },
+    {
+      "utc": "2017-01-01T00:00:00Z",
+      "body": "MeanNode",
+      "longitude_error_arcsec": 0.032557564964008634,
+      "declination_error_arcsec": 0.011965263263391535,
+      "speed_error_deg_per_day": 7.146735385432645e-8
+    },
+    {
+      "utc": "2017-01-01T00:00:00Z",
+      "body": "TrueNode",
+      "longitude_error_arcsec": 0.0024115824089676607,
+      "declination_error_arcsec": 0.0009210960634220555,
+      "speed_error_deg_per_day": 3.235833841014335e-7
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "MeanNode",
+      "longitude_error_arcsec": 0.03915244556083053,
+      "declination_error_arcsec": 0.0012980062081169308,
+      "speed_error_deg_per_day": 5.0124669706552716e-8
+    },
+    {
+      "utc": "2020-02-29T12:00:00Z",
+      "body": "TrueNode",
+      "longitude_error_arcsec": 0.003936934899684275,
+      "declination_error_arcsec": 0.00003190074124859166,
+      "speed_error_deg_per_day": 0.0000010814700921873976
+    },
+    {
+      "utc": "2026-08-02T00:00:00Z",
+      "body": "MeanNode",
+      "longitude_error_arcsec": 0.0521979230143188,
+      "declination_error_arcsec": 0.01833647858831,
+      "speed_error_deg_per_day": 1.9374734504251645e-8
+    },
+    {
+      "utc": "2026-08-02T00:00:00Z",
+      "body": "TrueNode",
+      "longitude_error_arcsec": 0.0021668562112608925,
+      "declination_error_arcsec": 0.0009187462246984524,
+      "speed_error_deg_per_day": 3.9427374659908865e-7
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "MeanNode",
+      "longitude_error_arcsec": 0.05243299037829274,
+      "declination_error_arcsec": 0.017833333817662833,
+      "speed_error_deg_per_day": 1.5191477457932034e-8
+    },
+    {
+      "utc": "2026-10-10T20:00:00Z",
+      "body": "TrueNode",
+      "longitude_error_arcsec": 0.001622584204596933,
+      "declination_error_arcsec": 0.0004522380166349649,
+      "speed_error_deg_per_day": 6.327891111101991e-8
+    },
+    {
+      "utc": "2027-06-30T23:59:59Z",
+      "body": "MeanNode",
+      "longitude_error_arcsec": 0.054147168157214765,
+      "declination_error_arcsec": 0.015453522992459057,
+      "speed_error_deg_per_day": 1.5128355658478032e-8
+    },
+    {
+      "utc": "2027-06-30T23:59:59Z",
+      "body": "TrueNode",
+      "longitude_error_arcsec": 0.01052781444741413,
+      "declination_error_arcsec": 0.002894348351389908,
+      "speed_error_deg_per_day": 0.0000013366664998459843
+    }
+  ],
+  "acceptance_limits": {
+    "physical_coordinates_arcsec": 0.25,
+    "physical_speed_deg_per_day": 0.0001,
+    "node_coordinates_arcsec": 0.1,
+    "node_speed_deg_per_day": 0.00001
+  },
+  "limitations": [
+    "Cross-method comparison: Swiss native frame versus Horizons IAU1976/1980 with EOP; not an identical-frame milliarcsecond accuracy claim",
+    "Horizons speed derived from rounded two-minute sample; not an independent exact velocity",
+    "Mean node is an analytical argument and true node is osculating geometry, not observed physical bodies",
+    "No observer transforms, UT1/EOP admission, houses, aspects or production activation"
+  ]
+}

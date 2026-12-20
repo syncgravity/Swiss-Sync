@@ -1,0 +1,5 @@
+# Fetched upstream source, ephemeris files and the local build
+data/
+__pycache__/
+*.pyc
+.venv/

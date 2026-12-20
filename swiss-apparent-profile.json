@@ -1,0 +1,37 @@
+{
+  "schema": "qualion.swiss.profile.v1",
+  "profile": "swiss-de441-geocentric-apparent-v1",
+  "source_manifest_digest": "f40bcef4106ba6ef2bb46f8db666ad5ebead982053238fb72c1cdbc580c63842",
+  "native_version": "2.10.03",
+  "utc_start": "2000-01-01T00:00:00.000Z",
+  "utc_end_exclusive": "2027-07-01T00:00:00.000Z",
+  "frame": "geocentric-true-ecliptic-of-date-Swiss-2.10.03",
+  "declination_frame": "geocentric-true-equator-of-date-Swiss-2.10.03",
+  "zodiac": "tropical",
+  "corrections": "native-apparent-physical-geometric-nodes",
+  "calculation_version": "swiss-2.10.03-native-apparent-nodes-v1",
+  "bodies": [
+    "Sun",
+    "Moon",
+    "Mercury",
+    "Venus",
+    "Mars",
+    "Jupiter",
+    "Saturn",
+    "Uranus",
+    "Neptune",
+    "Pluto",
+    "Chiron",
+    "MeanNode",
+    "TrueNode"
+  ],
+  "missing": [
+    "houses",
+    "angles",
+    "aspects",
+    "observer-transforms"
+  ],
+  "activation": "Internal local adapter only",
+  "planetary_positions": "Swiss default planetary system barycenters; Sun, Moon and Chiron body centers",
+  "lunar_nodes": "Ascending mean analytical and instantaneous osculating nodes; mathematical points, geometric with nutation, no light-time correction"
+}
