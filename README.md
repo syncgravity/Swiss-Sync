@@ -68,25 +68,6 @@ Time handling in the `sky` profile is deliberate: from 1972 to 2030 UTC is
 converted with ERFA and cross-checked against Swiss; outside that span the
 instant is treated as Universal Time and the result says `UT1`.
 
-## Used by Tao
-
-The Tao timepiece runs this worker as a separate process and reads its
-answers; none of this code is part of Tao. Tao finds a checkout through
-`QUALION_SWISS_SYNC_DIR` (by default a `SwissSync` or `Swiss-Sync` folder beside
-its own) and the build through `QUALION_AION_SWISS_DATA_DIR`.
-
-## What has been checked
-
-- `tests/test_worker.py` compares the Ascendant and Midheaven with an
-  independent derivation from ERFA, checks Lahiri against its defining value,
-  a New Moon, a widely published chart, the observed Moon, and the refusals.
-- `validation/` holds records from comparisons with NASA/JPL Horizons made by
-  the Tao test suite for the `geometric` and `apparent` profiles. They are
-  evidence for those two profiles, not for anything observer-dependent.
-
-Not covered: aspects, house systems other than whole-sign angles, altitude
-above sea level, and any astrological interpretation.
-
 ## Licence
 
 Swiss Ephemeris is offered by Astrodienst under the GNU Affero General Public
