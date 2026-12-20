@@ -1,7 +1,7 @@
 {
   "schema": "qualion.swiss.apparent-validation.v1",
   "manifest_digest": "f40bcef4106ba6ef2bb46f8db666ad5ebead982053238fb72c1cdbc580c63842",
-  "profile_digest": "3b46ef9be35a9db31372bb878de47048bf98f87ae70c9090af0fd042ebe08afe",
+  "profile_digest": "8f1df284ff6a81b3fa21dfd935d108a52a88b0f774acce63a41ad65668aac422",
   "physical_cases": [
     {
       "utc": "2000-01-01T12:00:00Z",
@@ -280,8 +280,8 @@
       "utc": "2000-01-01T00:00:00Z",
       "body": "TrueNode",
       "longitude_error_arcsec": 0.0019182934920536354,
-      "declination_error_arcsec": 0.0007863725031143076,
-      "speed_error_deg_per_day": 0.0000027161931588429167
+      "declination_error_arcsec": 0.0007863724903245384,
+      "speed_error_deg_per_day": 0.0000027162340861044965
     },
     {
       "utc": "2000-01-01T12:00:00Z",
@@ -293,8 +293,8 @@
     {
       "utc": "2000-01-01T12:00:00Z",
       "body": "TrueNode",
-      "longitude_error_arcsec": 0.0032523855225008447,
-      "declination_error_arcsec": 0.0004364602375517279,
+      "longitude_error_arcsec": 0.003252385113228229,
+      "declination_error_arcsec": 0.0004364602119721894,
       "speed_error_deg_per_day": 0.0000026904275487599216
     },
     {
@@ -308,29 +308,29 @@
       "utc": "2016-12-31T23:59:59Z",
       "body": "TrueNode",
       "longitude_error_arcsec": 0.0024116642634908203,
-      "declination_error_arcsec": 0.0009211262536723552,
-      "speed_error_deg_per_day": 1.8786090695555036e-7
+      "declination_error_arcsec": 0.0009211262984365476,
+      "speed_error_deg_per_day": 1.8782031793729281e-7
     },
     {
       "utc": "2017-01-01T00:00:00Z",
       "body": "MeanNode",
       "longitude_error_arcsec": 0.032557564964008634,
-      "declination_error_arcsec": 0.011965263263391535,
+      "declination_error_arcsec": 0.011965263231417111,
       "speed_error_deg_per_day": 7.146735385432645e-8
     },
     {
       "utc": "2017-01-01T00:00:00Z",
       "body": "TrueNode",
       "longitude_error_arcsec": 0.0024115824089676607,
-      "declination_error_arcsec": 0.0009210960634220555,
-      "speed_error_deg_per_day": 3.235833841014335e-7
+      "declination_error_arcsec": 0.000921096037842517,
+      "speed_error_deg_per_day": 3.235630895992436e-7
     },
     {
       "utc": "2020-02-29T12:00:00Z",
       "body": "MeanNode",
       "longitude_error_arcsec": 0.03915244556083053,
       "declination_error_arcsec": 0.0012980062081169308,
-      "speed_error_deg_per_day": 5.0124669706552716e-8
+      "speed_error_deg_per_day": 5.014513333734261e-8
     },
     {
       "utc": "2020-02-29T12:00:00Z",
@@ -365,7 +365,7 @@
       "body": "TrueNode",
       "longitude_error_arcsec": 0.001622584204596933,
       "declination_error_arcsec": 0.0004522380166349649,
-      "speed_error_deg_per_day": 6.327891111101991e-8
+      "speed_error_deg_per_day": 6.323798384944013e-8
     },
     {
       "utc": "2027-06-30T23:59:59Z",

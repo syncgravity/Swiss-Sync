@@ -18,12 +18,12 @@ try:
     if erfa.__version__!='2.0.1.5' or np.__version__!='2.2.6':raise ValueError('RUNTIME_VERSION_MISMATCH')
     if profile['source_manifest_digest']!=manifest_digest:raise ValueError('SWISS_PROFILE_MISMATCH')
     receipt=json.loads((root/'runtime-build.json').read_text())
-    if set(receipt)!={'schema','manifest_digest','library_name','library_bytes','library_sha256'} or receipt['schema']!='qualion.swiss.local-build.v1' or receipt['manifest_digest']!=manifest_digest or receipt['library_name']!='libswe.so':raise ValueError('SWISS_BUILD_MISMATCH')
-    checks.append({'path':'libswe.so','bytes':receipt['library_bytes'],'sha256':receipt['library_sha256']})
+    if set(receipt)!={'schema','manifest_digest','library_name','library_bytes','library_sha256'} or receipt['schema']!='qualion.swiss.local-build.v1' or receipt['manifest_digest']!=manifest_digest or receipt['library_name'] not in ('libswe.so','libswe.dylib'):raise ValueError('SWISS_BUILD_MISMATCH')
+    checks.append({'path':receipt['library_name'],'bytes':receipt['library_bytes'],'sha256':receipt['library_sha256']})
     verify_files()
     # Upstream permits an environment override; never inherit it into this profile.
     os.environ.pop('SE_EPHE_PATH',None)
-    lib=c.CDLL(str(root/'libswe.so'))
+    lib=c.CDLL(str(root/receipt['library_name']))
     lib.swe_version.argtypes=[c.c_char_p];lib.swe_version.restype=c.c_char_p
     lib.swe_set_ephe_path.argtypes=[c.c_char_p]
     lib.swe_calc.argtypes=[c.c_double,c.c_int,c.c_int,c.POINTER(c.c_double),c.c_char_p];lib.swe_calc.restype=c.c_int
@@ -38,7 +38,9 @@ try:
     if version.value.decode()!=profile['native_version']:raise ValueError('SWISS_VERSION_MISMATCH')
     lib.swe_set_ephe_path(str(root/'ephe').encode())
     print(canonical({'ready':True,'manifest_digest':manifest_digest,'profile_digest':profile_digest,'native_version':version.value.decode()}),flush=True)
-except Exception:
+except Exception as failure:
+    # The reason goes to stderr for whoever runs the worker; the protocol line stays generic.
+    print('swiss-worker: not ready: '+type(failure).__name__+': '+str(failure),file=sys.stderr,flush=True)
     print(canonical({'ready':False,'error':'SWISS_DATA_UNAVAILABLE'}),flush=True);sys.exit(1)
 start=int(datetime.datetime.fromisoformat(profile['utc_start'].replace('Z','+00:00')).timestamp()*1000)
 stop=int(datetime.datetime.fromisoformat(profile['utc_end_exclusive'].replace('Z','+00:00')).timestamp()*1000)

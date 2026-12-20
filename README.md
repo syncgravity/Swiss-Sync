@@ -9,14 +9,14 @@ says, it refuses to answer.
 
 ## Quick start
 
-Requires Python 3.10 or later, `gcc` and `make`.
+Requires Python 3.10 or later, a C compiler and `make` (on macOS, the Xcode command line tools). Builds on Linux and macOS.
 
 ```bash
 git clone https://github.com/syncgravity/Swiss-Sync.git SwissSync && cd SwissSync
 python3 -m venv .venv && . .venv/bin/activate
 pip install -r requirements.txt          # pyerfa and numpy, pinned
 python swiss-fetch.py data               # pinned Swiss source and 1800–2399 files, hash-verified
-python swiss-build.py data               # compiles libswe.so; needs gcc and make
+python swiss-build.py data               # compiles the shared library (libswe.so, or libswe.dylib on macOS)
 python tests/test_worker.py data         # the standalone check
 
 echo '{"id":1,"epoch_ms":1797724800000,"observer":{"latitude":41.31,"longitude":-105.59}}' \

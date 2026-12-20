@@ -5,7 +5,7 @@
 Runs with nothing but this repository, its requirements and a built data
 directory (swiss-fetch.py, swiss-build.py). It never skips.
 """
-import datetime, json, math, pathlib, subprocess, sys, warnings
+import datetime, json, math, pathlib, subprocess, sys, tempfile, warnings
 import erfa
 warnings.simplefilter('ignore')
 root = pathlib.Path(__file__).resolve().parents[1]
@@ -17,8 +17,11 @@ def arcsec(a, b): return abs((a - b + 540) % 360 - 180) * 3600
 
 class Worker:
     def __init__(self, mode):
-        self.p = subprocess.Popen([sys.executable, '-u', str(root / 'swiss-worker.py'), data, mode], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True)
-        ready = json.loads(self.p.stdout.readline()); assert ready.get('ready') is True, ready
+        self.log = tempfile.TemporaryFile(mode='w+')
+        self.p = subprocess.Popen([sys.executable, '-W', 'ignore', '-u', str(root / 'swiss-worker.py'), data, mode], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=self.log, text=True)
+        ready = json.loads(self.p.stdout.readline())
+        if ready.get('ready') is not True:
+            self.p.wait(timeout=10); self.log.seek(0); sys.exit('Worker did not start (' + mode + '). ' + (self.log.read().strip() or str(ready)) + '\nRun: python swiss-fetch.py ' + data + ' && python swiss-build.py ' + data)
         self.n = 0
     def ask(self, epoch, observer=None):
         self.n += 1; q = {'id': self.n, 'epoch_ms': epoch}
